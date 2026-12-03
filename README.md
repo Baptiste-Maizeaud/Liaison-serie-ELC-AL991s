@@ -42,3 +42,36 @@ Au lancement sur le terminal série (`gtkterm` sur `USART0`), un menu interactif
 4 - Envoyer
 Choix :
 ```
+> **exemple d'utilisation du menu:** ci dessous vous trouverez un exemple du rendu de ce menu
+```text
+1 - Channel (sortie[0])
+2 - Signe   (sortie[1])
+3 - Tension (sortie[2..3])
+4 - Envoyer
+Choix : 1
+Channel (a, b, c) : c
+sortie : c+00
+
+1 - Channel (sortie[0])
+2 - Signe   (sortie[1])
+3 - Tension (sortie[2..3])
+4 - Envoyer
+Choix : 2
+Signe (+ ou -) : -
+sortie : c-00
+
+1 - Channel (sortie[0])
+2 - Signe   (sortie[1])
+3 - Tension (sortie[2..3])
+4 - Envoyer
+Choix : 3
+Tension sur 2 chiffres (00..15) : 12
+sortie : c-12
+
+1 - Channel (sortie[0])
+2 - Signe   (sortie[1])
+3 - Tension (sortie[2..3])
+4 - Envoyer
+Choix : 4
+Envoi : c-12
+```
