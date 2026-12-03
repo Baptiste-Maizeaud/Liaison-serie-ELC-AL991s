@@ -27,3 +27,18 @@ Les commandes envoyées sur `USART1` respectent le format suivant (terminé par 
 
 ```text
 <voie><signe><tension_2_chiffres>\r
+```
+
+## Utilisation du menu interactif (`Menu.ino`)
+
+> **Note :** Cette interface de menu n'a pas encore été testée en conditions réelles sur le matériel (alimentation ELC AL991s).
+
+Au lancement sur le terminal série (`gtkterm` sur `USART0`), un menu interactif permet de modifier un à un les octets du tableau `sortie[4]` avant d'envoyer la commande complète à l'alimentation :
+
+```text
+1 - Channel (sortie[0])
+2 - Signe   (sortie[1])
+3 - Tension (sortie[2..3])
+4 - Envoyer
+Choix :
+```
